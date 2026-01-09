@@ -1,0 +1,17 @@
+.thumbnail-item {
+  list-style-type: none;
+  margin: 8px;
+}
+
+.thumbnail-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.thumbnail-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+}
